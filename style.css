@@ -1,0 +1,19 @@
+* {
+    box-sizing:border-box;
+}
+
+body {
+    background-color:rgb(141, 192, 199);
+    font-family: 'Gill Sans', 'Arial', sans-serif;
+    color: white;
+    text-align: center;
+    display: block;
+}
+
+#canvas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px auto;
+    background-color: rgb(111, 126, 126);
+}

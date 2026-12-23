@@ -3,7 +3,7 @@
 }
 
 body {
-    background-color:rgb(141, 192, 199);
+    background-color:rgb(121, 77, 118);
     font-family: 'Gill Sans', 'Arial', sans-serif;
     color: white;
     text-align: center;
@@ -15,5 +15,6 @@ body {
     justify-content: center;
     align-items: center;
     margin: 15px auto;
-    background-color: rgb(111, 126, 126);
+    background-color: rgb(47, 43, 47);
+    border: 5px solid rgb(47, 43, 47);
 }

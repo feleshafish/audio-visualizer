@@ -8,7 +8,7 @@
 <body>
 
     <h1>my audio visualizer!</h1>
-    <p>select an audio file to visualize it :D</p>
+    <p>select an audio file to see the magic happen :D</p>
 
 
     <input type="file" id="file" accept="audio/*">
@@ -44,7 +44,7 @@
 
                 analyzer.fftSize = 256; // scary fast fourier transform, the math that lets this happen
 
-                fftSize: analyzer.smoothingTimeConstant = 0.8;
+                fftSize: analyzer.smoothingTimeConstant = 0.7;
 
                 data = new Uint8Array(analyzer.frequencyBinCount); // array of frequencies!
 
@@ -65,7 +65,7 @@
             for (let i = 0; i < data.length; i++) { // loop through all frequencies in our data
                 const height= (data[i] / 255) * canvas.height;
 
-                ctx.fillStyle = `hsl(${i / data.length * 360 + 5}, 50%, 80%)`;
+                ctx.fillStyle = `hsl(${i / data.length * 360 + 5}, 70%, 60%)`;
 
                 ctx.fillRect(
                     i * barWidth,
@@ -76,6 +76,8 @@
             }
         }
     </script>
+
+    <img src="dancing-jotaro.gif" alt="dancing jotaro"/>
     
 </body>
 </html>
